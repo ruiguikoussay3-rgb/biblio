@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Ajout d'un livre</title>
+</head>
+<body>
+    <h1 class="heading">Ajout de livres</h1>
+    <form method="POST" action="#">
+        <div class="form-group">
+            <label for="num-livre">Numéro du livre :</label>
+            <input type="text" id="num-livre" name="num-livre" required>
+        </div>
+
+        <div class="form-group">
+            <label for="type-livre">Type du livre :</label>
+            <select id="type-livre" name="type-livre" size="4" required>
+                <option value="Algorithmique">Algorithmique</option>
+                <option value="Base de données">Base de données</option>
+                <option value="Multimédia">Multimédia</option>
+                <option value="Développement Web">Développement Web</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="titre-livre">Titre du livre :</label>
+            <input type="text" id="titre-livre" name="titre-livre" required>
+        </div>
+
+        <div class="form-group">
+            <label for="nbr-livre">Nombre d'exemplaires :</label>
+            <input type="number" id="nbr-livre" name="nbr-livre" required>
+        </div>
+
+        <div class="btn-group">
+            <input type="submit" value="Inscrire" class="confirm-btn">
+            <input type="reset" value="Annuler" class="cancel-btn">
+        </div>
+    </form>
+
+
+</body>
+</html>
